@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnología Asistiva - Accesibilidad</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Saltar al contenido principal</a>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" aria-label="Navegación principal">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">ACCESIBILIDAD 360</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Desplegar menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="navegacion.html">Navegación e IA</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="tecnologia.html" aria-current="page">Lectores y ARIA</a></li>
+                    <li class="nav-item"><a class="nav-link" href="legislacion.html">Ley Argentina</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Participantes</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main" class="container py-5">
+        <h2 class="text-center mb-5">Herramientas Fundamentales de Inclusión</h2>
+        
+        <div class="row g-4">
+            <div class="col-md-6">
+                <section class="card p-4 h-100">
+                    <h3 class="h4 mb-3">1. Lectores de Pantalla (Screen Readers)</h3>
+                    <p>Es un software de asistencia técnica que interpreta, decodifica y transmite el contenido de la interfaz web mediante una síntesis de voz parametrizada o derivándolo a una línea Braille física.</p>
+                    <p>Ejemplos destacados en la industria:</p>
+                    <ul>
+                        <li><strong>NVDA:</strong> Robusta opción de código abierto desarrollada en Python para Windows.</li>
+                        <li><strong>JAWS:</strong> Uno de los lectores comerciales más populares del entorno corporativo.</li>
+                        <li><strong>VoiceOver:</strong> La solución nativa integrada en el ecosistema Apple (macOS e iOS).</li>
+                    </ul>
+                    
+                    <div class="video-container ratio ratio-16x9 mt-4">
+                        <iframe src="https://www.youtube.com/embed/zizJLIQ-a3E" title="Video de la charla sobre Accesibilidad Web - Miguel Barraza" allowfullscreen></iframe>
+                    </div>
+                </section>
+            </div>
+
+            <div class="col-md-6">
+                <section class="card p-4 h-100 d-flex flex-column justify-content-between">
+                    <div>
+                        <h3 class="h4 mb-3">2. Etiquetas y Atributos ARIA</h3>
+                        <p><strong>WAI-ARIA</strong> (<em>Accessible Rich Internet Applications</em>) es una especificación técnica de la W3C que provee un completo ecosistema de atributos adicionales.</p>
+                        <p>Su fin es inyectar semántica y contexto donde el HTML nativo se queda corto, logrando que las tecnologías asistivas identifiquen menús interactivos, alertas en tiempo real o estados dinámicos.</p>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <h4 class="h6 text-muted">Ejemplo técnico de implementación:</h4>
+                        <div class="p-3 bg-dark text-success rounded font-monospace small">
+                            &lt;button aria-label="Cerrar menú lateral" aria-expanded="false"&gt;X&lt;/button&gt;
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-0">Proyecto de Accesibilidad Web 2026 | Diseñado para la inclusión social.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
